@@ -13,7 +13,7 @@ export function average(arr) {
  * @returns {number} Minimum value.
  */
 export function min(arr) {
-  return Math.min(arr);
+  return Math.min(...arr);
 }
 
 /**

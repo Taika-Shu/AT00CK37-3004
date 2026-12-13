@@ -58,7 +58,7 @@ export function filter(arr, fn) {
   const result = [];
 
   for (const item of arr) {
-    if (item) result.push(item);
+    if (fn(item)) result.push(item);
   }
 
   return result;
